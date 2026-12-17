@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Навчальний проєкт про волонтерство, взаємодопомогу та добрі справи.">
+  <title>Волонтерство — проєкт року</title>
+
+  <style>
+    :root {
+      --primary: #174C43;
+      --background: #F4F5F0;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--background);
+      color: var(--primary);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      padding: 28px 8%;
+      border-bottom: 1px solid var(--primary);
+    }
+
+    .logo {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    main {
+      width: 84%;
+      max-width: 1100px;
+      margin: auto;
+      padding: 75px 0;
+    }
+
+    .tag {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      margin-bottom: 22px;
+      font-weight: 700;
+    }
+
+    h1 {
+      font-size: clamp(42px, 8vw, 82px);
+      line-height: 1.05;
+      letter-spacing: -3px;
+      margin-bottom: 28px;
+    }
+
+    .description {
+      max-width: 680px;
+      font-size: 18px;
+      line-height: 1.8;
+      margin-bottom: 65px;
+    }
+
+    h2 {
+      font-size: 22px;
+      margin-bottom: 25px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .card {
+      border: 1px solid var(--primary);
+      padding: 28px 20px;
+      min-height: 155px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .card:hover {
+      background: var(--primary);
+      color: var(--background);
+    }
+
+    .number {
+      font-size: 13px;
+    }
+
+    .card h3 {
+      font-size: 23px;
+      font-weight: 600;
+    }
+
+    footer {
+      padding: 25px 8%;
+      border-top: 1px solid var(--primary);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    @media (max-width: 750px) {
+      .cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      main {
+        padding: 55px 0;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        letter-spacing: -1px;
+      }
+
+      .description {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">ВОЛОНТЕРСТВО.</div>
+  </header>
+
+  <main>
+    <p class="tag">Навчальний проєкт · 2026–2027</p>
+
+    <h1>Добро починається<br>з маленьких дій.</h1>
+
+    <p class="description">
+      Волонтерство — це добровільна діяльність, спрямована на допомогу
+      людям, тваринам і суспільству. Мій річний проєкт присвячений
+      дослідженню волонтерства та можливостей долучатися до добрих справ.
+      Його мета — показати, як сучасні цифрові інструменти можуть
+      допомагати поширювати ідеї взаємодопомоги.
+    </p>
+
+    <h2>Формати проєкту</h2>
+
+    <section class="cards" aria-label="Напрями проєкту">
+      <article class="card">
+        <span class="number">01 / ФОРМАТ</span>
+        <h3>Гра</h3>
+      </article>
+
+      <article class="card">
+        <span class="number">02 / ФОРМАТ</span>
+        <h3>Бот</h3>
+      </article>
+
+      <article class="card">
+        <span class="number">03 / ФОРМАТ</span>
+        <h3>Сайт</h3>
+      </article>
+
+      <article class="card">
+        <span class="number">04 / ФОРМАТ</span>
+        <h3>Застосунок</h3>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    Волонтерство — це можливість змінювати світ на краще.
+  </footer>
+
+</body>
+</html>
